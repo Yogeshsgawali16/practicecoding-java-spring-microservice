@@ -1,0 +1,19 @@
+package pring_ai_project.service;
+
+import org.springframework.ai.chat.model.ChatResponse;
+import org.springframework.stereotype.Service;
+
+@Service
+public class AIService {
+
+	private final OpenAiChatClient openAiChatClient;
+
+	public AIService(OpenAiChatClient openAiChatClient) {
+		this.openAiChatClient = openAiChatClient;
+	}
+
+	public String generateText(String prompt) {
+		ChatResponse response = openAiChatClient.call(prompt);
+		return response.getResult().getOutput().getContent();
+	}
+}

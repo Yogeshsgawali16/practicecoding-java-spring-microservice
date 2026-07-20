@@ -1,0 +1,14 @@
+package com;
+
+public class PrefixLetter {
+
+	public static void main(String[] args) {
+		String str[] = { "flight", "flower", "fly" };
+
+		System.out.println(PrefixLetter.longestletter(str));
+	}
+
+	public static String longestletter(String[] strs) {
+
+	}
+}

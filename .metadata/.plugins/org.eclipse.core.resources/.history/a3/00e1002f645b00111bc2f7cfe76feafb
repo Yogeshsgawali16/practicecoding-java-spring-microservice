@@ -1,0 +1,22 @@
+package com.exceptions.example;
+
+class insufficientAccountbalance extends Exception {
+
+	public insufficientAccountbalance(String message) {
+
+	}
+}
+
+public class TestBank {
+
+	double balance = 5000;
+	double amount;
+
+	void withdraw() throws insufficientAccountbalance {
+
+		if (amount > balance) {
+
+			throw new insufficientAccountbalance("Insufficient balance !!");
+		}
+	}
+}

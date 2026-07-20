@@ -1,0 +1,19 @@
+package com;
+
+public class Prefix {
+
+	public static void main(String[] args) {
+		
+		
+		
+		String str[] = {"Flight", "fly", "flower"};
+		
+		System.out.println(Prefix.logestPrefix(str));
+	}
+	
+	public static String logestPrefix(String strs[]) {
+		
+		
+		
+	}
+}

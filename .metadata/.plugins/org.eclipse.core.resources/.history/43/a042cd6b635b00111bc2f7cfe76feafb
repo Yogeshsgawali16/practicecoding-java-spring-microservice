@@ -1,0 +1,12 @@
+package com.exceptions.example;
+
+class insufficientAccountbalance extends Exception {
+
+	public insufficientAccountbalance() {
+
+	}
+}
+
+public class TestBank {
+
+}

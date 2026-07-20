@@ -1,0 +1,16 @@
+package Shri;
+
+import java.util.*;
+
+public class Students {
+
+	String name;
+	List<String> color;
+
+	Students(String name, List<String> color) {
+		super();
+		this.name = name;
+		this.color = color;
+	}
+
+}

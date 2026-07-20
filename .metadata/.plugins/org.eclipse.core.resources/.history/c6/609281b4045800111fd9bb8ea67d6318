@@ -1,0 +1,9 @@
+package com.example.hashmap;
+
+public class CollisionOccurs {
+
+	public static void main(String[] args) {
+
+	}
+
+}

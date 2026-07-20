@@ -1,0 +1,21 @@
+package com.exceptions.example;
+
+class insufficientAccountbalance extends Exception {
+
+	public insufficientAccountbalance() {
+
+	}
+}
+
+public class TestBank {
+
+	double balance = 5000;
+	double amount;
+
+	void withdraw() {
+
+		if (amount > balance) {
+
+		}
+	}
+}

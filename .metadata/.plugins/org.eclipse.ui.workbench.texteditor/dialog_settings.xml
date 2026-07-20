@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="java.lang.Class">
+		<item key="replaceBarOpen" value="false"/>
+		<list key="findhistory">
+			<item value="spring-ai"/>
+			<item value="jpa"/>
+			<item value="jwt"/>
+			<item value="jjwt"/>
+			<item value="IOException"/>
+			<item value="Eureka"/>
+			<item value="Eureka "/>
+			<item value="Eureka cli"/>
+			<item value="JPA"/>
+			<item value="postgresql"/>
+			<item value="Computer Init"/>
+			<item value="Computer Info"/>
+		</list>
+	</section>
+</section>

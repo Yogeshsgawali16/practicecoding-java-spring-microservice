@@ -1,0 +1,14 @@
+package com.prefix;
+
+public class prefix {
+
+	public static void main(String[] args) {
+		String str[] = { "fly", "flower", "flight" };
+
+		System.out.println(prefix.longeststringprefix(str));
+	}
+
+	public static String longeststringprefix(String strs[]) {
+
+	}
+}

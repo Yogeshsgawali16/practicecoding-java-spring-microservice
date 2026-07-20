@@ -1,0 +1,13 @@
+package Synechron.com;
+
+import java.util.List;
+
+public class dunmmy {
+
+	public static void main(String[] args) {
+		List<String> names = List.of("ABC", "XYZ", "PQR");​‌
+		int counter =0;​‌
+		names.foreach(name -> count++;​‌
+		sys("name " + name + "count" + count )
+	}
+}

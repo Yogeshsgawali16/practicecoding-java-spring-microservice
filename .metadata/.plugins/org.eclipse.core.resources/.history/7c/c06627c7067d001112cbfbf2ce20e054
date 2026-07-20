@@ -1,0 +1,14 @@
+package com;
+
+public class dummy {
+
+	public static void main(String[] args) {
+
+		String str[] = { " flower", "fly", "flight" };
+	}
+
+	public static String longstprefix(String strs[]) {
+		return "";
+
+	}
+}

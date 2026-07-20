@@ -1,0 +1,17 @@
+package com.OOP.OOPS.Ihheritance;
+
+class animal {
+	void eat() {
+		System.out.println("Eating");
+	}
+}
+
+class Dog extends animal {
+	void bark() {
+		System.out.println("Barking");
+	}
+}
+
+public class Main {
+
+}

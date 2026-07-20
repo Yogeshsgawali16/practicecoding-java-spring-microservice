@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;PLSQL/ output based on the salary&apos; to &apos; output based on the salary.sql&apos;" description="Rename resource &apos; output based on the salary&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input=" output based on the salary" name=" output based on the salary.sql" stamp="1779862532130" updateReferences="true"/>
+</session>

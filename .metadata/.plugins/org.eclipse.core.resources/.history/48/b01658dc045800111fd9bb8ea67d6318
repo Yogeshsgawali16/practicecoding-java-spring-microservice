@@ -1,0 +1,16 @@
+package com.example.hashmap;
+
+import java.util.*;
+
+public class CollisionOccurs {
+
+	public static void main(String[] args) {
+
+		HashMap<String, Integer> l1 = new HashMap<String, Integer>();
+		l1.put("AB", 2);
+		l1.put("CB", 2);
+		System.out.println(l1.hashCode());
+
+	}
+
+}

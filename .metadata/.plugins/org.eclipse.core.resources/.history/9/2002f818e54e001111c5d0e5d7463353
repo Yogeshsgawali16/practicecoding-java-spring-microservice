@@ -1,0 +1,11 @@
+package com.Fail_Fast_Fail_Safe;
+
+import java.util.List;
+
+public class Fail_Fast {
+
+	public static void main(String[] args) {
+		List<String> l1 
+	
+	}
+}

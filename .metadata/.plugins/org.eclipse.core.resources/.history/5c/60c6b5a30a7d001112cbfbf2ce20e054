@@ -1,0 +1,9 @@
+package com;
+
+public class PrefixLetter {
+
+	public static void main(String[] args) {
+		String str[] = { "flight", "flower", "fly" };
+	}
+
+}

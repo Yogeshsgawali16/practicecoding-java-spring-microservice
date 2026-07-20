@@ -1,0 +1,17 @@
+package com.exceptions.example;
+
+public class throwthrows {
+	public static void main(String[] args) {
+		try {
+			
+		}catch (Exception e) {
+			// TODO: handle exception
+		}finally {
+			
+		}
+	}
+
+	public static void show() {
+		throw new Exceptions()
+		{	}
+}

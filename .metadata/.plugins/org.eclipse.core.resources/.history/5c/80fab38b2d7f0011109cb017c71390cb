@@ -1,0 +1,12 @@
+package main;
+import java.util.*;
+public class Employee {
+	
+	public static void main(String[] args) {
+		List<EmplyeeDetails> l1 = new ArrayList<EmplyeeDetails>();
+		l1.add(new EmplyeeDetails("Yogesh", 29));
+		
+		
+	}
+
+}

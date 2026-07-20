@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="SmartImportWizard">
+		<item key="SmartImportRootWizardPage.STORE_HIDE_ALREADY_OPEN" value="false"/>
+		<item key="SmartImportRootWizardPage.STORE_CLOSE_IMPORTED" value="false"/>
+		<item key="SmartImportRootWizardPage.STORE_NESTED_PROJECTS" value="true"/>
+		<item key="SmartImportRootWizardPage.STORE_CONFIGURE_NATURES" value="true"/>
+		<list key="org.eclipse.ui.internal.wizards.datatransfer.SmartImportRootWizardPage.knownSources">
+			<item value="C:\Users\2000193945\Downloads\spring-ai-project\spring-ai-project"/>
+			<item value="C:\Users\2000193945\Downloads\SrilankaStatePopulations-main\SrilankaStatePopulations-main"/>
+			<item value="C:\Users\2000193945\Downloads\Simple\Simple"/>
+			<item value="C:\Users\2000193945\Downloads\Exceptionspring\Exceptionspring"/>
+			<item value="C:\Users\2000193945\Downloads\JWT_Implementions\JWT_Implementions"/>
+			<item value="C:\Users\2000193945\Downloads\Spring-Security-Demo\Spring-Security-Demo"/>
+			<item value="C:\Users\2000193945\Downloads\Spring-Security\Spring-Security"/>
+			<item value="C:\Users\2000193945\Downloads\springboot-docker-demo\springboot-docker-demo"/>
+			<item value="C:\Users\2000193945\Downloads\Circuit Breaker Pattern09062026\Circuit-Breaker-Pattern09062026"/>
+			<item value="C:\Users\2000193945\Downloads\eureka-server09062026\eureka-server09062026"/>
+			<item value="C:\Users\2000193945\Downloads\microservices-demo09062026\microservices-demo09062026"/>
+			<item value="C:\Users\2000193945\Downloads\EurekaServerApplication09062026\EurekaServerApplication09062026"/>
+			<item value="C:\Users\2000193945\Downloads\JWTDemo\JWTDemo"/>
+			<item value="C:\Users\2000193945\Downloads\Welcome\Welcome"/>
+			<item value="C:\Users\2000193945\Downloads\HospitalApplications\HospitalApplications"/>
+			<item value="C:\Users\2000193945\Downloads\BankingApplications\BankingApplications"/>
+			<item value="C:\Users\2000193945\Downloads\corejavamadeeasy\corejavamadeeasy-master"/>
+			<item value="C:\Users\2000193945\Downloads\demo\demo"/>
+		</list>
+		<section name="SmartImportWizard.dialogBounds">
+			<item key="DIALOG_X_ORIGIN" value="204"/>
+			<item key="DIALOG_Y_ORIGIN" value="7"/>
+			<item key="DIALOG_WIDTH" value="886"/>
+			<item key="DIALOG_HEIGHT" value="646"/>
+			<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-18|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
+		</section>
+	</section>
+	<section name="NewWizardAction">
+		<item key="NewWizardSelectionPage.STORE_SELECTED_ID" value="org.eclipse.ui.wizards.new.project"/>
+		<list key="NewWizardSelectionPage.STORE_EXPANDED_CATEGORIES_ID">
+			<item value="org.eclipse.ui.Basic"/>
+			<item value="org.eclipse.buildship.ui.creationwizards"/>
+			<item value="org.eclipse.jdt.ui.java"/>
+		</list>
+		<section name="NewWizard.dialogBounds">
+			<item key="DIALOG_X_ORIGIN" value="0"/>
+			<item key="DIALOG_Y_ORIGIN" value="0"/>
+			<item key="DIALOG_WIDTH" value="613"/>
+			<item key="DIALOG_HEIGHT" value="500"/>
+			<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-18|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
+		</section>
+	</section>
+	<section name="BasicNewProjectResourceWizard">
+		<section name="BasicNewProjectResourceWizard.dialogBounds">
+			<item key="DIALOG_X_ORIGIN" value="0"/>
+			<item key="DIALOG_Y_ORIGIN" value="0"/>
+			<item key="DIALOG_WIDTH" value="613"/>
+			<item key="DIALOG_HEIGHT" value="500"/>
+			<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-18|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
+		</section>
+	</section>
+</section>

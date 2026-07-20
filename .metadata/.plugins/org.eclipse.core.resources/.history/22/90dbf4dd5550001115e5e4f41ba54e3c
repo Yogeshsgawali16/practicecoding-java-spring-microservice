@@ -1,0 +1,9 @@
+package com.principles;
+
+interface paymentUPI {
+
+}
+
+public class OCP {
+
+}

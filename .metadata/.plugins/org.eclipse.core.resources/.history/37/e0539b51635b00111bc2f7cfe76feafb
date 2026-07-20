@@ -1,0 +1,9 @@
+package com.exceptions.example;
+
+class insufficientAccountbalance {
+
+}
+
+public class TestBank {
+
+}

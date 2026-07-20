@@ -1,0 +1,17 @@
+package Shri;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
+
+public class Main {
+
+	public static void main(String[] args) {
+		List<Students> students = new ArrayList<Students>();
+
+		students.add(new Students("Amit", Arrays.asList("Red", "Blue")));
+		students.add(new Students("Ravi", Arrays.asList("Green", "Red")));
+		students.add(new Students("Sneha", Arrays.asList("Yellow")));
+
+	}
+}
